@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard Sakumu</title>
+    <link rel="stylesheet" href="/CSS/Dashboard.css">
+</head>
+<body>
+
+    <div class="sidebar-box">
+        <div class="sidebar-atas">
+            <h3>Sidebar Navigation</h3>
+            <ul>
+                <li>
+                    <a href="dashsboard.html">
+                        <img src="/ASSETS/beranda.png" alt="beranda">
+                        Beranda
+                    </a>
+                </li>
+                <li>
+                    <a href="analisis.html">
+                        <img src="/ASSETS/analisis.png" alt="analisis">
+                        Analisis
+                    </a>
+                </li>
+                <li>
+                    <a href="kategori.html">
+                        <img src="/ASSETS/kategori.png" alt="kategori">
+                        Kategori
+                    </a>
+                </li>
+                <li>
+                    <a href="riwayat.html">
+                        <img src="/ASSETS/riwayat2.png" alt="riwayat">
+                        Riwayat
+                    </a>
+                </li>
+                <li>
+                    <a href="profil.html">
+                        <img src="/ASSETS/profil.png" alt="profil">
+                        Profil
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <div class="sidebar-bawah">
+            <a href="login.html" class="btn-keluar">
+                <img src="keluar.png" alt="keluar">
+                keluar
+            </a>
+        </div>
+    </div>
+
+    <div class="main-content">
+
+        <div class="header-box">
+            <div>
+                <h2>Halo, Username!</h2>
+                <p>Kamis, 11 November 2026</p>
+            </div>
+            <button onclick="bukaNotifikasi()" class="notif-btn">
+                <img src="/ASSETS/lonceng (2).png" alt="notifikasi">
+            </button>
+
+            <div id="modalNotifikasi" class="modal-overlay">
+                <div class="modal-content">
+                    <span class="close-btn" onclick="tutupNotifikasi()">X</span>
+                    <h3 class="modal-title">Notifikasi Sakumu</h3>
+
+                    <div class="notif-card sukses">
+                        <img src="/ASSETS/piala.png" alt="Trophy">
+                        <div>
+                            <h4 class="notif-title">Penghargaan Berhemat</h4>
+                            <p class="notif-desc">Selamat! Anda berhasil menuntaskan misi berhemat bulan ini.</p>
+                        </div>
+                    </div>
+
+                    <div class="notif-card gagal">
+                        <img src="/ASSETS/dompet-sedih.png" alt="Sad Wallet">
+                        <div>
+                            <h4 class="notif-title">Pengeluaran Melebihi Batas</h4>
+                            <p class="notif-desc">Sayang sekali, pengeluaran bulan ini melebihi batas target.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="ringkasan-box">
+            <h3>Ringkasan Saldo</h3>
+            <div class="kartu-grid">
+
+                <div class="kartu-item kartu-saldo">
+                    <img src="/ASSETS/saldo.png" alt="Saldo">
+                    <div class="kartu-teks">
+                        <p>Total Saldo Saat Ini</p>
+                        <strong>RP 2.475.000</strong>
+                    </div>
+                </div>
+
+                <div class="kartu-item kartu-pemasukan">
+                    <img src="/ASSETS/pemasukan.png" alt="Pemasukan">
+                    <div class="kartu-teks">
+                        <p>Total Pemasukan Bulan Ini</p>
+                        <strong>RP 5.000.000</strong>
+                    </div>
+                </div>
+
+                <div class="kartu-item kartu-pengeluaran">
+                    <img src="/ASSETS/pengeluaran.png" alt="Pengeluaran">
+                    <div class="kartu-teks">
+                        <p>Total Pengeluaran Bulan Ini</p>
+                        <strong>RP 2.525.000</strong>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="tabel-box">
+            <h3>Riwayat Transaksi Terakhir</h3>
+            <table>
+                <tr>
+                    <th>Tanggal</th>
+                    <th>Keterangan</th>
+                    <th>Kategori</th>
+                    <th>Nominal</th>
+                </tr>
+                <tr>
+                    <td>18/10/2026</td>
+                    <td>Sarapan pagi</td>
+                    <td>Makan/Minum</td>
+                    <td>-RP 25.000</td>
+                </tr>
+                <tr>
+                    <td>1/11/2026</td>
+                    <td>Foto copy tugas</td>
+                    <td>Pendidikan/tugas</td>
+                    <td>-RP 50.000</td>
+                </tr>
+            </table>
+            <br>
+            <a href="riwayat.html" class="btn-lihat">Lihat Semua</a>
+        </div>
+    </div>
+
+</body>
+</html>

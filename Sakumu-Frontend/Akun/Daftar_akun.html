@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <link rel="stylesheet" href="/CSS/Daftar_akun.css">
+    </head>
+    <body>
+        <div class="Logo_Sakumu">
+            <img src="/ASSETS/onboarding5.png" alt="Logo Sakumu">
+            <h2>Buat Akun Baru</h2>
+            <form id="formDaftar">
+                <div>
+                    <label for="username">ID User/Username</label>
+                    <input type="text" id="username" placeholder="Username">
+                </div>
+                <div>
+                    <label for="nama">Nama Lengkap</label>
+                    <input type="text" id="nama" placeholder="Nama Anda">
+                </div>
+                <div>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="Email anda">
+                </div>
+                <div>
+                    <label for="password">Password</label>
+                    <div class="bungkus_input">
+                        <input type="password" id="password" placeholder="Min. 8 karakter, ada simbol">
+                        <img src="/ASSETS/Mata.png" alt="Lihat Password Mata" class="mata">
+                    </div>
+                </div>
+                <p id="pesan"></p>
+                <button type="submit">Daftar Sekarang</button>
+                <p>Sudah Punya Akun? <a href="/HTML/Login.html">Login</a></p>
+            </form>
+        </div>
+    </body>
+</html>

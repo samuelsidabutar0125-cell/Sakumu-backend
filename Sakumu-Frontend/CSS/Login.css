@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #E3F4FC;
+    color: #1f2937;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.Logo_gold {
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+}
+
+.Logo_gold img {
+    width: 140px;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+.Logo_gold h2 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #374151;
+}
+
+form {
+    background-color: #ffffff;
+    padding: 24px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    text-align: left;
+}
+
+form div {
+    margin-bottom: 16px;
+}
+
+label {
+    display: block;
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+input {
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 15px;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    background-color: #ffffff;
+    outline: none;
+}
+
+input:focus {
+    border-color: #0f172a;
+}
+
+.bungkus_input {
+    position: relative;
+    margin-bottom: 0;
+}
+
+.bungkus_input input {
+    padding-right: 42px;
+}
+
+form a {
+    display: block;
+    text-align: right;
+    font-size: 14px;
+    font-weight: bold;
+    color: #0f172a;
+    text-decoration: none;
+    margin-bottom: 24px;
+    cursor: pointer;
+}
+
+button {
+    display: block;
+    width: 70%;
+    margin: 0 auto;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #ffffff;
+    background-color: #0f172a;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1e293b;
+}
+
+.Logo_gold p {
+    margin-top: 20px;
+    font-size: 15px;
+}
+
+.Logo_gold p a {
+    color: #1f2937;
+    text-decoration: underline;
+}
+
+@media (min-width: 768px) {
+    body {
+        background-color: #E3F4FC;
+    }
+
+    .Logo_gold {
+        max-width: 460px;
+    }
+
+    .Logo_gold img {
+        width: 200px;
+        margin: auto;
+    }
+
+    .Logo_gold h2 {
+        font-size: 28px;
+    }
+
+    form {
+        padding: 32px;
+    }
+}
+
+.Logo_gold .mata {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 20px;
+    height: auto;
+    margin: 0;
+    cursor: pointer;
+}
